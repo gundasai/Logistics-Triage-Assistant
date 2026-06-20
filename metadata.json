@@ -1,0 +1,6 @@
+{
+  "name": "Logistics Triage Assistant",
+  "description": "Triage raw, chaotic logistics communication logs into Instant Urgent vs Routine sections, with custom AI-generated draft replies, and persistent archiving.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
